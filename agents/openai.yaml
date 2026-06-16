@@ -1,0 +1,4 @@
+interface:
+  display_name: "风格匹配写作"
+  short_description: "根据任务匹配中英文写作风格，给出框架并直接创作中文文章"
+  default_prompt: "Use $style-matched-writer to match a suitable writing style and draft a Chinese article from my topic and materials."
